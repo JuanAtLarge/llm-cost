@@ -1,13 +1,29 @@
 {
-  "name": "llm-cost",
+  "name": "llm-cost-compare",
   "version": "1.0.0",
   "description": "See what your prompt costs across every major AI model. No API key needed.",
   "main": "index.js",
-  "bin": { "llm-cost": "./index.js" },
-  "keywords": ["llm", "cost", "pricing", "gpt", "claude", "gemini", "ai", "tokens"],
+  "bin": {
+    "llm-cost": "index.js"
+  },
+  "keywords": [
+    "llm",
+    "cost",
+    "pricing",
+    "gpt",
+    "claude",
+    "gemini",
+    "ai",
+    "tokens"
+  ],
   "author": "Juan🦙 <thejuanatlarge@gmail.com> (https://x.com/JuanAtLarge)",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/JuanAtLarge/llm-cost.git" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JuanAtLarge/llm-cost.git"
+  },
   "homepage": "https://github.com/JuanAtLarge/llm-cost#readme",
-  "engines": { "node": ">=14" }
+  "engines": {
+    "node": ">=14"
+  }
 }

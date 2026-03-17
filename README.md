@@ -9,29 +9,29 @@ Built by [@JuanAtLarge](https://x.com/JuanAtLarge) because I got tired of guessi
 No install needed:
 
 ```bash
-npx llm-cost "your prompt here"
+npx llm-cost-compare "your prompt here"
 ```
 
 ## Examples
 
 ```bash
 # Basic cost comparison
-npx llm-cost "Summarize this article in 3 bullet points"
+npx llm-cost-compare "Summarize this article in 3 bullet points"
 
 # With a file
-npx llm-cost "Summarize this: $(cat mydoc.txt)"
+npx llm-cost-compare "Summarize this: $(cat mydoc.txt)"
 
 # Specify expected output length
-npx llm-cost "Write a blog post about AI agents" --output=1000
+npx llm-cost-compare "Write a blog post about AI agents" --output=1000
 
 # Filter by provider
-npx llm-cost "Hello world" --provider=Anthropic
+npx llm-cost-compare "Hello world" --provider=Anthropic
 
 # Show all models (default shows top 10 cheapest)
-npx llm-cost "Hello world" --all
+npx llm-cost-compare "Hello world" --all
 
 # Pipe input
-echo "Explain quantum computing simply" | npx llm-cost
+echo "Explain quantum computing simply" | npx llm-cost-compare
 ```
 
 ## Sample Output
