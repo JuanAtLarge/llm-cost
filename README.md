@@ -60,13 +60,13 @@ GPT-4o mini            OpenAI       $0.000003     $0.0030/1k calls
 
 | Provider | Models |
 |----------|--------|
-| OpenAI | GPT-4o, GPT-4o mini, GPT-4 Turbo, o1, o1 mini, o3 mini |
-| Anthropic | Claude 3.5 Sonnet, Claude 3.5 Haiku, Claude 3 Opus |
-| Google | Gemini 1.5 Pro/Flash, Gemini 2.0 Flash, Gemini 2.5 Pro |
-| Meta/OSS | Llama 3.3 70B, Llama 3.1 405B |
+| OpenAI | GPT-5.2 Pro, GPT-5.2, GPT-5, GPT-5 Mini, GPT-5 Nano, GPT-4o, GPT-4o mini, GPT-4 Turbo, o1, o1 mini, o3 mini |
+| Anthropic | Claude Opus 4.6, Claude Sonnet 4.6, Claude Haiku 4.5, Claude 3.5 Sonnet, Claude 3.5 Haiku, Claude 3 Opus |
+| Google | Gemini 3.1 Pro, Gemini 3 Flash, Gemini 2.5 Pro/Flash/Flash-Lite, Gemini 2.0 Flash, Gemini 1.5 Pro/Flash/Flash-8B |
+| Meta/OSS | Llama 3.3 70B, Llama 3.1 405B, Llama 3 70B, Llama 3 8B |
 | Mistral | Mistral Large, Mistral Small |
 | Deepseek | Deepseek V3, Deepseek R1 |
-| xAI | Grok 2 |
+| xAI | Grok 2, Grok 3, Grok 3 Mini |
 
 Pricing updated March 2026. PRs welcome to keep it current.
 

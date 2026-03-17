@@ -4,26 +4,50 @@
 
 // Pricing per 1M tokens (input / output) — updated March 2026
 const MODELS = [
+  // OpenAI
+  { name: 'GPT-5.2 Pro',          provider: 'OpenAI',    input: 21.00,  output: 168.00 },
+  { name: 'GPT-5.2',              provider: 'OpenAI',    input: 1.75,   output: 14.00  },
+  { name: 'GPT-5',                provider: 'OpenAI',    input: 1.25,   output: 10.00  },
+  { name: 'GPT-5 Mini',           provider: 'OpenAI',    input: 0.25,   output: 2.00   },
+  { name: 'GPT-5 Nano',           provider: 'OpenAI',    input: 0.05,   output: 0.40   },
   { name: 'GPT-4o',               provider: 'OpenAI',    input: 2.50,   output: 10.00  },
   { name: 'GPT-4o mini',          provider: 'OpenAI',    input: 0.15,   output: 0.60   },
   { name: 'GPT-4 Turbo',          provider: 'OpenAI',    input: 10.00,  output: 30.00  },
   { name: 'o1',                   provider: 'OpenAI',    input: 15.00,  output: 60.00  },
   { name: 'o1 mini',              provider: 'OpenAI',    input: 1.10,   output: 4.40   },
   { name: 'o3 mini',              provider: 'OpenAI',    input: 1.10,   output: 4.40   },
+  // Anthropic
+  { name: 'Claude Opus 4.6',      provider: 'Anthropic', input: 5.00,   output: 25.00  },
+  { name: 'Claude Sonnet 4.6',    provider: 'Anthropic', input: 3.00,   output: 15.00  },
+  { name: 'Claude Haiku 4.5',     provider: 'Anthropic', input: 1.00,   output: 5.00   },
   { name: 'Claude 3.5 Sonnet',    provider: 'Anthropic', input: 3.00,   output: 15.00  },
   { name: 'Claude 3.5 Haiku',     provider: 'Anthropic', input: 0.80,   output: 4.00   },
   { name: 'Claude 3 Opus',        provider: 'Anthropic', input: 15.00,  output: 75.00  },
+  // Google
+  { name: 'Gemini 3.1 Pro',       provider: 'Google',    input: 2.00,   output: 12.00  },
+  { name: 'Gemini 3 Flash',       provider: 'Google',    input: 0.50,   output: 3.00   },
+  { name: 'Gemini 2.5 Pro',       provider: 'Google',    input: 1.25,   output: 10.00  },
+  { name: 'Gemini 2.5 Flash',     provider: 'Google',    input: 0.30,   output: 2.50   },
+  { name: 'Gemini 2.5 Flash-Lite',provider: 'Google',    input: 0.10,   output: 0.40   },
+  { name: 'Gemini 2.0 Flash',     provider: 'Google',    input: 0.10,   output: 0.40   },
   { name: 'Gemini 1.5 Pro',       provider: 'Google',    input: 1.25,   output: 5.00   },
   { name: 'Gemini 1.5 Flash',     provider: 'Google',    input: 0.075,  output: 0.30   },
-  { name: 'Gemini 2.0 Flash',     provider: 'Google',    input: 0.10,   output: 0.40   },
-  { name: 'Gemini 2.5 Pro',       provider: 'Google',    input: 1.25,   output: 10.00  },
+  { name: 'Gemini 1.5 Flash-8B',  provider: 'Google',    input: 0.0375, output: 0.15   },
+  // Meta / OSS
   { name: 'Llama 3.3 70B',        provider: 'Meta/OSS',  input: 0.23,   output: 0.40   },
   { name: 'Llama 3.1 405B',       provider: 'Meta/OSS',  input: 0.80,   output: 0.80   },
+  { name: 'Llama 3 70B',          provider: 'Meta/OSS',  input: 0.51,   output: 0.74   },
+  { name: 'Llama 3 8B',           provider: 'Meta/OSS',  input: 0.05,   output: 0.08   },
+  // Mistral
   { name: 'Mistral Large',        provider: 'Mistral',   input: 2.00,   output: 6.00   },
   { name: 'Mistral Small',        provider: 'Mistral',   input: 0.10,   output: 0.30   },
+  // Deepseek
   { name: 'Deepseek V3',          provider: 'Deepseek',  input: 0.27,   output: 1.10   },
   { name: 'Deepseek R1',          provider: 'Deepseek',  input: 0.55,   output: 2.19   },
+  // xAI
   { name: 'Grok 2',               provider: 'xAI',       input: 2.00,   output: 10.00  },
+  { name: 'Grok 3',               provider: 'xAI',       input: 3.00,   output: 15.00  },
+  { name: 'Grok 3 Mini',          provider: 'xAI',       input: 0.30,   output: 0.50   },
 ];
 
 // Rough token estimator: ~4 chars per token for English
